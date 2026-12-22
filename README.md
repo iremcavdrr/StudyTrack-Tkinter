@@ -11,7 +11,3 @@ Tkinter ile geliştirilmiş günlük çalışma takip masaüstü uygulaması.
 ## Çalıştırma
 ```bash
 python study_track.py
-
-## Ekran Görüntüsü
-![StudyTrack Arayüzü](screenshot.png)
-
